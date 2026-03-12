@@ -1,0 +1,23 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <view class="userinfo">
+    <button wx:if="{{!hasUserInfo && canIUse}}" open-type="getUserInfo" bindgetuserinfo="getUserInfo"> 获取头像昵称 </button>
+    <block wx:else>
+      <image bindtap="bindViewTap" class="userinfo-avatar" src="{{userInfo.avatarUrl}}" mode="cover"></image>
+      <text class="userinfo-nickname">{{userInfo.nickName}}</text>
+    </block>
+  </view>
+  <view class="usermotto">
+    <text class="user-motto">{{motto}}</text>
+  </view>
+  <view class="features">
+    <view class="feature-item" bindtap="navigateTo" data-path="/pages/about/about">
+      <text class="feature-icon">📱</text>
+      <text class="feature-text">关于我们</text>
+    </view>
+    <view class="feature-item" bindtap="navigateTo" data-path="/pages/profile/profile">
+      <text class="feature-icon">👤</text>
+      <text class="feature-text">个人中心</text>
+    </view>
+  </view>
+</view>

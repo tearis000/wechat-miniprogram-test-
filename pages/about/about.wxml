@@ -1,0 +1,29 @@
+<!--pages/about/about.wxml-->
+<view class="container">
+  <view class="about-header">
+    <image class="logo" src="/images/logo.png" mode="aspectFit"></image>
+    <text class="app-name">微信小程序</text>
+    <text class="version">版本 1.0.0</text>
+  </view>
+
+  <view class="about-content">
+    <view class="content-item">
+      <text class="content-title">关于我们</text>
+      <text class="content-text">这是一个基于微信小程序开发框架构建的示例应用。展示小程序的基本功能和最佳实践。</text>
+    </view>
+
+    <view class="content-item">
+      <text class="content-title">功能特点</text>
+      <text class="content-text">• 完整的页面导航系统\n• 用户信息管理\n• 响应式布局设计\n• TabBar 底部导航</text>
+    </view>
+
+    <view class="content-item">
+      <text class="content-title">技术栈</text>
+      <text class="content-text">• WXML - 页面结构\n• WXSS - 页面样式\n• JavaScript - 页面逻辑\n• 云开发 - 后端服务</text>
+    </view>
+  </view>
+
+  <view class="about-footer">
+    <text class="copyright">© 2026 微信小程序示例</text>
+  </view>
+</view>

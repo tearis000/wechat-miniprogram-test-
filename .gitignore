@@ -1,0 +1,16 @@
+# 忽略文件说明
+
+# 微信小程序开发者工具
+.DS_Store
+node_modules/
+miniprogram_npm/
+
+# 构建产物
+dist/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
